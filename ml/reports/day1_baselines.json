@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "data_dir": "D:\\spend-it-right-ml-day1\\spend-it-right-ml\\data\\splits",
+  "follower_count_excluded": true,
+  "baselines": {
+    "influencer_intel_usual_result": {
+      "overall": {
+        "mae": 0.28110790632225774,
+        "n_posts": 1500
+      },
+      "seen": {
+        "mae": 0.27534444638442285,
+        "n_posts": 1350
+      },
+      "unseen": {
+        "mae": 0.33297904576277193,
+        "n_posts": 150
+      }
+    },
+    "influencer_intel_10th_90th_range": {
+      "q_low": -0.44119407209187345,
+      "q_high": 0.4437845796991397,
+      "coverage": 0.7866666666666666,
+      "avg_width": 0.8849786517910132,
+      "n_posts": 1500
+    },
+    "trend_scout": {
+      "n_dates": 5,
+      "avg_eligible_topics": 34.2,
+      "momentum_top10_precision": 0.02,
+      "random_top10_precision": 0.13999999999999999,
+      "theoretical_random_benchmark": 0.2
+    },
+    "campaign_auditor_sudden_jump_smoke": {
+      "caught": 3,
+      "total_altered": 10,
+      "recall": 0.3
+    }
+  }
+}
